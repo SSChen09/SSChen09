@@ -6,8 +6,9 @@
   <a href="https://sschen09.github.io"><img src="https://img.shields.io/badge/Website-sschen09.github.io-2EA44F?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="个人网站"></a>
   <a href="https://x.com/sslc0721"><img src="https://img.shields.io/badge/X-@sslc0721-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X"></a>
   <a href="https://space.bilibili.com/313257685"><img src="https://img.shields.io/badge/Bilibili-313257685-00A1D6?style=for-the-badge&amp;logo=bilibili&amp;logoColor=white" alt="Bilibili"></a>
+  <br />
   <a href="https://qm.qq.com/q/TY6HyMNZyq"><img src="https://img.shields.io/badge/QQ-%E8%81%94%E7%B3%BB%E6%88%91-12B7F5?style=for-the-badge&amp;logo=tencentqq&amp;logoColor=white" alt="QQ"></a>
-  <a href="mailto:sansanchen09@gmail.com"><img src="https://img.shields.io/badge/Email-sansanchen09%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="mailto:sansanchen09@gmail.com"><img src="https://img.shields.io/badge/Email-%E9%82%AE%E7%AE%B1-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
 
 ---
@@ -31,6 +32,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+  <br />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
